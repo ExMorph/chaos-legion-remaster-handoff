@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chaos-legion-remast.local/schemas/asset_manifest.schema.json",
+  "title": "Derived asset manifest",
+  "type": "object",
+  "required": ["schema_version", "converter", "assets"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "converter": {
+      "type": "object",
+      "required": ["name", "version"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "git_commit": { "type": "string" }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "source", "source_sha256", "kind", "license_status"],
+        "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string", "description": "Relative path in hybrid/out" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "source": { "type": "string", "description": "Original game file or derived input" },
+          "source_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "kind": { "enum": ["model", "skeleton", "animation", "texture", "material", "audio", "data"] },
+          "license_status": { "enum": ["user-provided", "original-project", "third-party", "unknown"] },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

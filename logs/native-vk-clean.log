@@ -1,0 +1,2633 @@
+Direct3DCreate8(0xDC)
+GetAdapterCount -> 1
+GetAdapterIdentifier(0, 0, p=<REDACTED_HASH_PREFIX> sizeof=1068)
+GetAdapterDisplayMode(0)
+GetAdapterModeCount(0) -> 1
+EnumAdapterModes(0, 0)
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceType(0, 1, 22, 22, 0) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 80) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 80) -> <REDACTED_HASH_PREFIX>
+GetDeviceCaps(0, 2, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceType(0, 2, 22, 22, 0) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 2, 22, 2, 1, 80) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 2, 22, 22, 80) -> <REDACTED_HASH_PREFIX>
+GetAdapterCount -> 1
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CreateDevice: 640x500 fmt=22 count=1 windowed=1 depth=1
+selected adapter: Intel(R) Arc(TM) B580 Graphics, family 0
+memory budget: deviceLocal=12118 MiB hostVisible=32546 MiB heaps=2
+N3 renderer: 640x500 depth=124 push=64 bytes
+device: Intel(R) Arc(TM) B580 Graphics (8086:e20b), api 1.4.359, queue family 0
+swapchain: 640x500 format=44 presentMode=0 images=2
+device[1]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[2]: GetBackBuffer -> stub surface
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 26) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 25) -> <REDACTED_HASH_PREFIX>
+device[3]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=0 fmt=21 pool=2 images=+1
+device[4]: GetRenderTarget
+device[5]: GetDepthStencilSurface
+device[6]: CreateDepthStencilSurface -> stub surface
+device[7]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+device[8]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+device[9]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[10]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[11]: CreateTexture -> N2 texture
+CreateTexture 256x256 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[12]: GetDirect3D
+device[13]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 2, 3, 75) -> <REDACTED_HASH_PREFIX>
+device[14]: CreateTexture -> N2 texture
+texture format 75 not host-visible; CPU fallback
+CreateTexture 512x512 levels=1 usage=2 fmt=75 pool=0 images=+0
+device[15]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+DebugSetMute
+device[16]: GetDirect3D
+device[17]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[18]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 5, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 22) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[19]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[20]: CreateCubeTexture -> N2 cube texture
+CreateCubeTexture edge=256 levels=1 fmt=22 pool=1 images=+6
+device[21]: CreateTexture -> N2 texture
+CreateTexture 2048x1 levels=1 usage=0 fmt=21 pool=1 images=+1
+ValidateVertexShader -> S_OK
+device[22]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[23]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[24]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[25]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[26]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[27]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[28]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[29]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[30]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[31]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[32]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[33]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[34]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[35]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[36]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[37]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[38]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[39]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[40]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[41]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[42]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[43]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[44]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[45]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[46]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[47]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[48]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[49]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[50]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[51]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[52]: CreateVertexShader
+ValidatePixelShader -> S_OK
+device[53]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[54]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[55]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[56]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[57]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[58]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[59]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[60]: CreatePixelShader
+device[61]: SetVertexShader
+N3 census VS: handle=0x2
+device[62]: SetVertexShader
+device[63]: DeleteVertexShader
+device[64]: DeleteVertexShader
+device[65]: DeleteVertexShader
+device[66]: DeleteVertexShader
+device[67]: DeleteVertexShader
+device[68]: DeleteVertexShader
+device[69]: DeleteVertexShader
+device[70]: DeleteVertexShader
+device[71]: DeleteVertexShader
+device[72]: DeleteVertexShader
+device[73]: DeleteVertexShader
+device[74]: DeleteVertexShader
+device[75]: DeleteVertexShader
+device[76]: DeleteVertexShader
+device[77]: DeleteVertexShader
+device[78]: DeleteVertexShader
+device[79]: DeleteVertexShader
+device[80]: DeleteVertexShader
+device[81]: DeleteVertexShader
+device[82]: DeleteVertexShader
+device[83]: DeleteVertexShader
+device[84]: DeleteVertexShader
+device[85]: DeleteVertexShader
+device[86]: DeleteVertexShader
+device[87]: DeleteVertexShader
+device[88]: DeleteVertexShader
+device[89]: DeleteVertexShader
+device[90]: DeleteVertexShader
+device[91]: DeleteVertexShader
+device[92]: DeleteVertexShader
+device[93]: DeleteVertexShader
+device[94]: SetPixelShader
+N3 census PS: handle=0x0
+device[95]: DeletePixelShader
+device[96]: DeletePixelShader
+device[97]: DeletePixelShader
+device[98]: DeletePixelShader
+device[99]: DeletePixelShader
+device[100]: DeletePixelShader
+device[101]: DeletePixelShader
+device[102]: DeletePixelShader
+device[103]: Reset
+resize: 640x480 -> ok
+device[104]: GetBackBuffer -> stub surface
+device[105]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=0 fmt=21 pool=2 images=+1
+device[106]: GetRenderTarget
+device[107]: GetDepthStencilSurface
+device[108]: CreateDepthStencilSurface -> stub surface
+device[109]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+device[110]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+device[111]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[112]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[113]: CreateTexture -> N2 texture
+CreateTexture 256x256 levels=1 usage=1 fmt=21 pool=0 images=+1
+device[114]: GetDirect3D
+device[115]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 2, 3, 75) -> <REDACTED_HASH_PREFIX>
+device[116]: CreateTexture -> N2 texture
+texture format 75 not host-visible; CPU fallback
+CreateTexture 512x512 levels=1 usage=2 fmt=75 pool=0 images=+0
+device[117]: CreateTexture -> N2 texture
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+DebugSetMute
+device[118]: GetDirect3D
+device[119]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[120]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 5, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 22) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[121]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[122]: CreateCubeTexture -> N2 cube texture
+CreateCubeTexture edge=256 levels=1 fmt=22 pool=1 images=+6
+device[123]: CreateTexture -> N2 texture
+CreateTexture 2048x1 levels=1 usage=0 fmt=21 pool=1 images=+1
+ValidateVertexShader -> S_OK
+device[124]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[125]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[126]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[127]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[128]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[129]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[130]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[131]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[132]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[133]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[134]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[135]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[136]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[137]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[138]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[139]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[140]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[141]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[142]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[143]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[144]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[145]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[146]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[147]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[148]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[149]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[150]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[151]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[152]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[153]: CreateVertexShader
+ValidateVertexShader -> S_OK
+device[154]: CreateVertexShader
+ValidatePixelShader -> S_OK
+device[155]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[156]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[157]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[158]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[159]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[160]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[161]: CreatePixelShader
+ValidatePixelShader -> S_OK
+device[162]: CreatePixelShader
+device[163]: TestCooperativeLevel
+device[164]: SetRenderState
+N3 census RS: state=7 value=1
+device[165]: SetRenderState
+N3 census RS: state=8 value=3
+device[166]: SetRenderState
+N3 census RS: state=9 value=2
+device[167]: SetRenderState
+N3 census RS: state=10 value=0
+device[168]: SetRenderState
+N3 census RS: state=14 value=1
+device[169]: SetRenderState
+N3 census RS: state=15 value=0
+device[170]: SetRenderState
+N3 census RS: state=16 value=1
+device[171]: SetRenderState
+N3 census RS: state=19 value=2
+device[172]: SetRenderState
+N3 census RS: state=20 value=1
+device[173]: SetRenderState
+N3 census RS: state=22 value=3
+device[174]: SetRenderState
+N3 census RS: state=23 value=4
+device[175]: SetRenderState
+N3 census RS: state=25 value=8
+device[176]: SetRenderState
+N3 census RS: state=26 value=1
+device[177]: SetRenderState
+N3 census RS: state=27 value=0
+device[178]: SetRenderState
+N3 census RS: state=29 value=0
+device[179]: SetRenderState
+N3 census RS: state=28 value=0
+device[180]: SetRenderState
+N3 census RS: state=34 value=0
+device[181]: SetRenderState
+N3 census RS: state=40 value=0
+device[182]: SetRenderState
+N3 census RS: state=47 value=0
+device[183]: SetRenderState
+N3 census RS: state=48 value=0
+device[184]: SetRenderState
+N3 census RS: state=52 value=0
+device[185]: SetRenderState
+N3 census RS: state=53 value=1
+device[186]: SetRenderState
+N3 census RS: state=54 value=1
+device[187]: SetRenderState
+N3 census RS: state=55 value=1
+device[188]: SetRenderState
+N3 census RS: state=56 value=8
+device[189]: SetRenderState
+N3 census RS: state=57 value=0
+device[190]: SetRenderState
+N3 census RS: state=58 value=4294967295
+device[191]: SetRenderState
+N3 census RS: state=59 value=4294967295
+device[192]: SetRenderState
+N3 census RS: state=128 value=0
+device[193]: SetRenderState
+N3 census RS: state=129 value=0
+device[194]: SetRenderState
+N3 census RS: state=130 value=0
+device[195]: SetRenderState
+N3 census RS: state=131 value=0
+device[196]: SetRenderState
+N3 census RS: state=132 value=0
+device[197]: SetRenderState
+N3 census RS: state=133 value=0
+device[198]: SetRenderState
+N3 census RS: state=134 value=0
+device[199]: SetRenderState
+N3 census RS: state=135 value=0
+device[200]: SetRenderState
+N3 census RS: state=136 value=1
+device[201]: SetRenderState
+N3 census RS: state=137 value=1
+device[202]: SetRenderState
+N3 census RS: state=139 value=0
+device[203]: SetRenderState
+N3 census RS: state=140 value=0
+device[204]: SetRenderState
+N3 census RS: state=141 value=1
+device[205]: SetRenderState
+N3 census RS: state=142 value=1
+device[206]: SetRenderState
+N3 census RS: state=143 value=0
+device[207]: SetRenderState
+N3 census RS: state=145 value=1
+device[208]: SetRenderState
+N3 census RS: state=146 value=2
+device[209]: SetRenderState
+N3 census RS: state=147 value=2
+device[210]: SetRenderState
+N3 census RS: state=148 value=0
+device[211]: SetRenderState
+N3 census RS: state=151 value=0
+device[212]: SetRenderState
+N3 census RS: state=152 value=0
+device[213]: SetRenderState
+N3 census RS: state=171 value=1
+device[214]: SetPixelShader
+device[215]: SetTextureStageState
+N3 census TSS: stage=0 type=1 value=4
+device[216]: SetTextureStageState
+N3 census TSS: stage=0 type=4 value=2
+device[217]: SetTextureStageState
+N3 census TSS: stage=0 type=2 value=2
+device[218]: SetTextureStageState
+N3 census TSS: stage=0 type=3 value=1
+device[219]: SetTextureStageState
+N3 census TSS: stage=0 type=5 value=2
+device[220]: SetTextureStageState
+N3 census TSS: stage=0 type=6 value=0
+device[221]: SetTextureStageState
+N3 census TSS: stage=0 type=11 value=0
+device[222]: SetTextureStageState
+N3 census TSS: stage=0 type=13 value=1
+device[223]: SetTextureStageState
+N3 census TSS: stage=0 type=14 value=1
+device[224]: SetTextureStageState
+N3 census TSS: stage=0 type=15 value=0
+device[225]: SetTextureStageState
+N3 census TSS: stage=0 type=16 value=1
+device[226]: SetTextureStageState
+N3 census TSS: stage=0 type=17 value=1
+device[227]: SetTextureStageState
+N3 census TSS: stage=0 type=18 value=0
+device[228]: SetTextureStageState
+N3 census TSS: stage=0 type=19 value=0
+device[229]: SetTextureStageState
+N3 census TSS: stage=0 type=20 value=0
+device[230]: SetTextureStageState
+N3 census TSS: stage=0 type=21 value=1
+device[231]: SetTextureStageState
+N3 census TSS: stage=0 type=24 value=0
+device[232]: SetTextureStageState
+N3 census TSS: stage=0 type=25 value=1
+device[233]: SetTexture
+device[234]: SetTextureStageState
+N3 census TSS: stage=1 type=1 value=1
+device[235]: SetTextureStageState
+N3 census TSS: stage=1 type=4 value=1
+device[236]: SetTextureStageState
+N3 census TSS: stage=1 type=2 value=2
+device[237]: SetTextureStageState
+N3 census TSS: stage=1 type=3 value=1
+device[238]: SetTextureStageState
+N3 census TSS: stage=1 type=5 value=2
+device[239]: SetTextureStageState
+N3 census TSS: stage=1 type=6 value=0
+device[240]: SetTextureStageState
+N3 census TSS: stage=1 type=11 value=1
+device[241]: SetTextureStageState
+N3 census TSS: stage=1 type=13 value=1
+device[242]: SetTextureStageState
+N3 census TSS: stage=1 type=14 value=1
+device[243]: SetTextureStageState
+N3 census TSS: stage=1 type=15 value=0
+device[244]: SetTextureStageState
+N3 census TSS: stage=1 type=16 value=1
+device[245]: SetTextureStageState
+N3 census TSS: stage=1 type=17 value=1
+device[246]: SetTextureStageState
+N3 census TSS: stage=1 type=18 value=0
+device[247]: SetTextureStageState
+N3 census TSS: stage=1 type=19 value=0
+device[248]: SetTextureStageState
+N3 census TSS: stage=1 type=20 value=0
+device[249]: SetTextureStageState
+N3 census TSS: stage=1 type=21 value=1
+device[250]: SetTextureStageState
+N3 census TSS: stage=1 type=24 value=0
+device[251]: SetTextureStageState
+N3 census TSS: stage=1 type=25 value=1
+device[252]: SetTexture
+device[253]: SetTextureStageState
+N3 census TSS: stage=2 type=1 value=1
+device[254]: SetTextureStageState
+N3 census TSS: stage=2 type=4 value=1
+device[255]: SetTextureStageState
+N3 census TSS: stage=2 type=2 value=2
+device[256]: SetTextureStageState
+N3 census TSS: stage=2 type=3 value=1
+device[257]: SetTextureStageState
+N3 census TSS: stage=2 type=5 value=2
+device[258]: SetTextureStageState
+N3 census TSS: stage=2 type=6 value=0
+device[259]: SetTextureStageState
+N3 census TSS: stage=2 type=11 value=2
+device[260]: SetTextureStageState
+N3 census TSS: stage=2 type=13 value=1
+device[261]: SetTextureStageState
+N3 census TSS: stage=2 type=14 value=1
+device[262]: SetTextureStageState
+N3 census TSS: stage=2 type=15 value=0
+device[263]: SetTextureStageState
+N3 census TSS: stage=2 type=16 value=1
+device[264]: SetTextureStageState
+N3 census TSS: stage=2 type=17 value=1
+device[265]: SetTextureStageState
+N3 census TSS: stage=2 type=18 value=0
+device[266]: SetTextureStageState
+N3 census TSS: stage=2 type=19 value=0
+device[267]: SetTextureStageState
+N3 census TSS: stage=2 type=20 value=0
+device[268]: SetTextureStageState
+N3 census TSS: stage=2 type=21 value=1
+device[269]: SetTextureStageState
+N3 census TSS: stage=2 type=24 value=0
+device[270]: SetTextureStageState
+N3 census TSS: stage=2 type=25 value=1
+device[271]: SetTexture
+device[272]: SetTextureStageState
+N3 census TSS: stage=3 type=1 value=1
+device[273]: SetTextureStageState
+N3 census TSS: stage=3 type=4 value=1
+device[274]: SetTextureStageState
+N3 census TSS: stage=3 type=2 value=2
+device[275]: SetTextureStageState
+N3 census TSS: stage=3 type=3 value=1
+device[276]: SetTextureStageState
+N3 census TSS: stage=3 type=5 value=2
+device[277]: SetTextureStageState
+N3 census TSS: stage=3 type=6 value=0
+device[278]: SetTextureStageState
+N3 census TSS: stage=3 type=11 value=3
+device[279]: SetTextureStageState
+N3 census TSS: stage=3 type=13 value=1
+device[280]: SetTextureStageState
+N3 census TSS: stage=3 type=14 value=1
+device[281]: SetTextureStageState
+N3 census TSS: stage=3 type=15 value=0
+device[282]: SetTextureStageState
+N3 census TSS: stage=3 type=16 value=1
+device[283]: SetTextureStageState
+N3 census TSS: stage=3 type=17 value=1
+device[284]: SetTextureStageState
+N3 census TSS: stage=3 type=18 value=0
+device[285]: SetTextureStageState
+N3 census TSS: stage=3 type=19 value=0
+device[286]: SetTextureStageState
+N3 census TSS: stage=3 type=20 value=0
+device[287]: SetTextureStageState
+N3 census TSS: stage=3 type=21 value=1
+device[288]: SetTextureStageState
+N3 census TSS: stage=3 type=24 value=0
+device[289]: SetTextureStageState
+N3 census TSS: stage=3 type=25 value=1
+device[290]: SetTexture
+device[291]: SetRenderState
+N3 census RS: state=153 value=0
+device[292]: GetDepthStencilSurface
+device[293]: Clear
+device[294]: BeginScene
+device[295]: EndScene
+GetAdapterDisplayMode(0)
+device[296]: TestCooperativeLevel
+device[297]: SetRenderState
+device[298]: SetRenderState
+device[299]: SetRenderState
+device[300]: SetRenderState
+device[301]: SetRenderState
+device[302]: SetRenderState
+device[303]: SetRenderState
+device[304]: SetRenderState
+device[305]: SetRenderState
+device[306]: SetRenderState
+device[307]: SetRenderState
+device[308]: SetRenderState
+device[309]: SetRenderState
+device[310]: SetRenderState
+device[311]: SetRenderState
+device[312]: SetRenderState
+device[313]: SetRenderState
+device[314]: SetRenderState
+device[315]: SetRenderState
+device[316]: SetRenderState
+device[317]: SetRenderState
+device[318]: SetRenderState
+device[319]: SetRenderState
+device[320]: SetRenderState
+device[321]: SetRenderState
+device[322]: SetRenderState
+device[323]: SetRenderState
+device[324]: SetRenderState
+device[325]: SetRenderState
+device[326]: SetRenderState
+device[327]: SetRenderState
+device[328]: SetRenderState
+device[329]: SetRenderState
+device[330]: SetRenderState
+device[331]: SetRenderState
+device[332]: SetRenderState
+device[333]: SetRenderState
+device[334]: SetRenderState
+device[335]: SetRenderState
+device[336]: SetRenderState
+device[337]: SetRenderState
+device[338]: SetRenderState
+device[339]: SetRenderState
+device[340]: SetRenderState
+device[341]: SetRenderState
+device[342]: SetRenderState
+device[343]: SetRenderState
+device[344]: SetRenderState
+device[345]: SetRenderState
+device[346]: SetRenderState
+device[347]: SetPixelShader
+device[348]: SetTextureStageState
+device[349]: SetTextureStageState
+device[350]: SetTextureStageState
+device[351]: SetTextureStageState
+device[352]: SetTextureStageState
+device[353]: SetTextureStageState
+device[354]: SetTextureStageState
+device[355]: SetTextureStageState
+device[356]: SetTextureStageState
+device[357]: SetTextureStageState
+device[358]: SetTextureStageState
+device[359]: SetTextureStageState
+device[360]: SetTextureStageState
+device[361]: SetTextureStageState
+device[362]: SetTextureStageState
+device[363]: SetTextureStageState
+device[364]: SetTextureStageState
+device[365]: SetTextureStageState
+device[366]: SetTexture
+device[367]: SetTextureStageState
+device[368]: SetTextureStageState
+device[369]: SetTextureStageState
+device[370]: SetTextureStageState
+device[371]: SetTextureStageState
+device[372]: SetTextureStageState
+device[373]: SetTextureStageState
+device[374]: SetTextureStageState
+device[375]: SetTextureStageState
+device[376]: SetTextureStageState
+device[377]: SetTextureStageState
+device[378]: SetTextureStageState
+device[379]: SetTextureStageState
+device[380]: SetTextureStageState
+device[381]: SetTextureStageState
+device[382]: SetTextureStageState
+device[383]: SetTextureStageState
+device[384]: SetTextureStageState
+device[385]: SetTexture
+device[386]: SetTextureStageState
+device[387]: SetTextureStageState
+device[388]: SetTextureStageState
+device[389]: SetTextureStageState
+device[390]: SetTextureStageState
+device[391]: SetTextureStageState
+device[392]: SetTextureStageState
+device[393]: SetTextureStageState
+device[394]: SetTextureStageState
+device[395]: SetTextureStageState
+device[396]: SetTextureStageState
+device[397]: SetTextureStageState
+device[398]: SetTextureStageState
+device[399]: SetTextureStageState
+device[400]: SetTextureStageState
+device[401]: SetTextureStageState
+device[402]: SetTextureStageState
+device[403]: SetTextureStageState
+device[404]: SetTexture
+device[405]: SetTextureStageState
+device[406]: SetTextureStageState
+device[407]: SetTextureStageState
+device[408]: SetTextureStageState
+device[409]: SetTextureStageState
+device[410]: SetTextureStageState
+device[411]: SetTextureStageState
+device[412]: SetTextureStageState
+device[413]: SetTextureStageState
+device[414]: SetTextureStageState
+device[415]: SetTextureStageState
+device[416]: SetTextureStageState
+device[417]: SetTextureStageState
+device[418]: SetTextureStageState
+device[419]: SetTextureStageState
+device[420]: SetTextureStageState
+device[421]: SetTextureStageState
+device[422]: SetTextureStageState
+device[423]: SetTexture
+device[424]: SetRenderState
+device[425]: GetDepthStencilSurface
+device[426]: Clear
+device[427]: BeginScene
+device[428]: SetRenderState
+device[429]: SetRenderState
+device[430]: SetRenderState
+device[431]: SetRenderState
+device[432]: SetRenderState
+device[433]: SetRenderState
+device[434]: SetRenderState
+device[435]: SetRenderState
+device[436]: SetRenderState
+device[437]: SetRenderState
+device[438]: SetRenderState
+device[439]: SetRenderState
+device[440]: SetRenderState
+device[441]: SetRenderState
+device[442]: SetRenderState
+device[443]: SetRenderState
+device[444]: SetRenderState
+device[445]: SetRenderState
+device[446]: SetRenderState
+device[447]: SetRenderState
+device[448]: SetRenderState
+device[449]: SetRenderState
+device[450]: SetRenderState
+device[451]: SetRenderState
+device[452]: SetRenderState
+device[453]: SetRenderState
+device[454]: SetRenderState
+device[455]: SetRenderState
+device[456]: SetRenderState
+device[457]: SetRenderState
+device[458]: SetRenderState
+device[459]: SetRenderState
+device[460]: SetRenderState
+device[461]: SetRenderState
+device[462]: SetRenderState
+device[463]: SetRenderState
+device[464]: SetRenderState
+device[465]: SetRenderState
+device[466]: SetRenderState
+device[467]: SetRenderState
+device[468]: SetRenderState
+device[469]: SetRenderState
+device[470]: SetRenderState
+device[471]: SetRenderState
+device[472]: SetRenderState
+device[473]: SetRenderState
+device[474]: SetRenderState
+device[475]: SetRenderState
+device[476]: SetRenderState
+device[477]: SetRenderState
+device[478]: SetPixelShader
+device[479]: SetTextureStageState
+device[480]: SetTextureStageState
+device[481]: SetTextureStageState
+device[482]: SetTextureStageState
+device[483]: SetTextureStageState
+device[484]: SetTextureStageState
+device[485]: SetTextureStageState
+device[486]: SetTextureStageState
+device[487]: SetTextureStageState
+device[488]: SetTextureStageState
+device[489]: SetTextureStageState
+device[490]: SetTextureStageState
+device[491]: SetTextureStageState
+device[492]: SetTextureStageState
+device[493]: SetTextureStageState
+device[494]: SetTextureStageState
+device[495]: SetTextureStageState
+device[496]: SetTextureStageState
+device[497]: SetTexture
+device[498]: SetTextureStageState
+device[499]: SetTextureStageState
+device[500]: SetTextureStageState
+device[501]: SetTextureStageState
+device[502]: SetTextureStageState
+device[503]: SetTextureStageState
+device[504]: SetTextureStageState
+device[505]: SetTextureStageState
+device[506]: SetTextureStageState
+device[507]: SetTextureStageState
+device[508]: SetTextureStageState
+device[509]: SetTextureStageState
+device[510]: SetTextureStageState
+device[511]: SetTextureStageState
+device[512]: SetTextureStageState
+device[513]: SetTextureStageState
+device[514]: SetTextureStageState
+device[515]: SetTextureStageState
+device[516]: SetTexture
+device[517]: SetTextureStageState
+device[518]: SetTextureStageState
+device[519]: SetTextureStageState
+device[520]: SetTextureStageState
+device[521]: SetTextureStageState
+device[522]: SetTextureStageState
+device[523]: SetTextureStageState
+device[524]: SetTextureStageState
+device[525]: SetTextureStageState
+device[526]: SetTextureStageState
+device[527]: SetTextureStageState
+device[528]: SetTextureStageState
+device[529]: SetTextureStageState
+device[530]: SetTextureStageState
+device[531]: SetTextureStageState
+device[532]: SetTextureStageState
+device[533]: SetTextureStageState
+device[534]: SetTextureStageState
+device[535]: SetTexture
+device[536]: SetTextureStageState
+device[537]: SetTextureStageState
+device[538]: SetTextureStageState
+device[539]: SetTextureStageState
+device[540]: SetTextureStageState
+device[541]: SetTextureStageState
+device[542]: SetTextureStageState
+device[543]: SetTextureStageState
+device[544]: SetTextureStageState
+device[545]: SetTextureStageState
+device[546]: SetTextureStageState
+device[547]: SetTextureStageState
+device[548]: SetTextureStageState
+device[549]: SetTextureStageState
+device[550]: SetTextureStageState
+device[551]: SetTextureStageState
+device[552]: SetTextureStageState
+device[553]: SetTextureStageState
+device[554]: SetTexture
+device[555]: SetRenderState
+device[556]: SetRenderState
+N3 census RS: state=27 value=1
+device[557]: SetRenderState
+N3 census RS: state=19 value=5
+device[558]: SetRenderState
+N3 census RS: state=20 value=6
+device[559]: SetTextureStageState
+N3 census TSS: stage=0 type=16 value=2
+device[560]: SetTextureStageState
+N3 census TSS: stage=0 type=17 value=2
+device[561]: SetTextureStageState
+device[562]: SetTextureStageState
+device[563]: SetTextureStageState
+N3 census TSS: stage=0 type=3 value=0
+device[564]: SetTextureStageState
+N3 census TSS: stage=0 type=4 value=4
+device[565]: SetTextureStageState
+device[566]: SetTextureStageState
+device[567]: SetTextureStageState
+device[568]: SetTextureStageState
+device[569]: SetTextureStageState
+device[570]: SetTextureStageState
+device[571]: SetTextureStageState
+N3 census TSS: stage=0 type=13 value=3
+device[572]: SetTextureStageState
+N3 census TSS: stage=0 type=14 value=3
+DebugSetMute
+device[573]: GetDirect3D
+device[574]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[575]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[576]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[577]: CreateTexture -> N2 texture
+CreateTexture 256x128 levels=1 usage=0 fmt=21 pool=1 images=+1
+device[578]: EndScene
+device[579]: Present
+first Present
+device[580]: TestCooperativeLevel
+device[581]: SetRenderState
+device[582]: SetRenderState
+device[583]: SetRenderState
+device[584]: SetRenderState
+device[585]: SetRenderState
+device[586]: SetRenderState
+device[587]: SetRenderState
+device[588]: SetRenderState
+device[589]: SetRenderState
+device[590]: SetRenderState
+device[591]: SetRenderState
+device[592]: SetRenderState
+device[593]: SetRenderState
+device[594]: SetRenderState
+device[595]: SetRenderState
+device[596]: SetRenderState
+device[597]: SetRenderState
+device[598]: SetRenderState
+device[599]: SetRenderState
+device[600]: SetRenderState
+device[601]: SetRenderState
+device[602]: SetRenderState
+device[603]: SetRenderState
+device[604]: SetRenderState
+device[605]: SetRenderState
+device[606]: SetRenderState
+device[607]: SetRenderState
+device[608]: SetRenderState
+device[609]: SetRenderState
+device[610]: SetRenderState
+device[611]: SetRenderState
+device[612]: SetRenderState
+device[613]: SetRenderState
+device[614]: SetRenderState
+device[615]: SetRenderState
+device[616]: SetRenderState
+device[617]: SetRenderState
+device[618]: SetRenderState
+device[619]: SetRenderState
+device[620]: SetRenderState
+device[621]: SetRenderState
+device[622]: SetRenderState
+device[623]: SetRenderState
+device[624]: SetRenderState
+device[625]: SetRenderState
+device[626]: SetRenderState
+device[627]: SetRenderState
+device[628]: SetRenderState
+device[629]: SetRenderState
+device[630]: SetRenderState
+device[631]: SetPixelShader
+device[632]: SetTextureStageState
+device[633]: SetTextureStageState
+device[634]: SetTextureStageState
+device[635]: SetTextureStageState
+device[636]: SetTextureStageState
+device[637]: SetTextureStageState
+device[638]: SetTextureStageState
+device[639]: SetTextureStageState
+device[640]: SetTextureStageState
+device[641]: SetTextureStageState
+device[642]: SetTextureStageState
+device[643]: SetTextureStageState
+device[644]: SetTextureStageState
+device[645]: SetTextureStageState
+device[646]: SetTextureStageState
+device[647]: SetTextureStageState
+device[648]: SetTextureStageState
+device[649]: SetTextureStageState
+device[650]: SetTexture
+device[651]: SetTextureStageState
+device[652]: SetTextureStageState
+device[653]: SetTextureStageState
+device[654]: SetTextureStageState
+device[655]: SetTextureStageState
+device[656]: SetTextureStageState
+device[657]: SetTextureStageState
+device[658]: SetTextureStageState
+device[659]: SetTextureStageState
+device[660]: SetTextureStageState
+device[661]: SetTextureStageState
+device[662]: SetTextureStageState
+device[663]: SetTextureStageState
+device[664]: SetTextureStageState
+device[665]: SetTextureStageState
+device[666]: SetTextureStageState
+device[667]: SetTextureStageState
+device[668]: SetTextureStageState
+device[669]: SetTexture
+device[670]: SetTextureStageState
+device[671]: SetTextureStageState
+device[672]: SetTextureStageState
+device[673]: SetTextureStageState
+device[674]: SetTextureStageState
+device[675]: SetTextureStageState
+device[676]: SetTextureStageState
+device[677]: SetTextureStageState
+device[678]: SetTextureStageState
+device[679]: SetTextureStageState
+device[680]: SetTextureStageState
+device[681]: SetTextureStageState
+device[682]: SetTextureStageState
+device[683]: SetTextureStageState
+device[684]: SetTextureStageState
+device[685]: SetTextureStageState
+device[686]: SetTextureStageState
+device[687]: SetTextureStageState
+device[688]: SetTexture
+device[689]: SetTextureStageState
+device[690]: SetTextureStageState
+device[691]: SetTextureStageState
+device[692]: SetTextureStageState
+device[693]: SetTextureStageState
+device[694]: SetTextureStageState
+device[695]: SetTextureStageState
+device[696]: SetTextureStageState
+device[697]: SetTextureStageState
+device[698]: SetTextureStageState
+device[699]: SetTextureStageState
+device[700]: SetTextureStageState
+device[701]: SetTextureStageState
+device[702]: SetTextureStageState
+device[703]: SetTextureStageState
+device[704]: SetTextureStageState
+device[705]: SetTextureStageState
+device[706]: SetTextureStageState
+device[707]: SetTexture
+device[708]: SetRenderState
+device[709]: GetDepthStencilSurface
+device[710]: Clear
+device[711]: BeginScene
+device[712]: SetRenderState
+device[713]: SetRenderState
+device[714]: SetRenderState
+device[715]: SetRenderState
+device[716]: SetRenderState
+device[717]: SetRenderState
+device[718]: SetRenderState
+device[719]: SetRenderState
+device[720]: SetRenderState
+device[721]: SetRenderState
+device[722]: SetRenderState
+device[723]: SetRenderState
+device[724]: SetRenderState
+device[725]: SetRenderState
+device[726]: SetRenderState
+device[727]: SetRenderState
+device[728]: SetRenderState
+device[729]: SetRenderState
+device[730]: SetRenderState
+device[731]: SetRenderState
+device[732]: SetRenderState
+device[733]: SetRenderState
+device[734]: SetRenderState
+device[735]: SetRenderState
+device[736]: SetRenderState
+device[737]: SetRenderState
+device[738]: SetRenderState
+device[739]: SetRenderState
+device[740]: SetRenderState
+device[741]: SetRenderState
+device[742]: SetRenderState
+device[743]: SetRenderState
+device[744]: SetRenderState
+device[745]: SetRenderState
+device[746]: SetRenderState
+device[747]: SetRenderState
+device[748]: SetRenderState
+device[749]: SetRenderState
+device[750]: SetRenderState
+device[751]: SetRenderState
+device[752]: SetRenderState
+device[753]: SetRenderState
+device[754]: SetRenderState
+device[755]: SetRenderState
+device[756]: SetRenderState
+device[757]: SetRenderState
+device[758]: SetRenderState
+device[759]: SetRenderState
+device[760]: SetRenderState
+device[761]: SetRenderState
+device[762]: SetPixelShader
+device[763]: SetTextureStageState
+device[764]: SetTextureStageState
+device[765]: SetTextureStageState
+device[766]: SetTextureStageState
+device[767]: SetTextureStageState
+device[768]: SetTextureStageState
+device[769]: SetTextureStageState
+device[770]: SetTextureStageState
+device[771]: SetTextureStageState
+device[772]: SetTextureStageState
+device[773]: SetTextureStageState
+device[774]: SetTextureStageState
+device[775]: SetTextureStageState
+device[776]: SetTextureStageState
+device[777]: SetTextureStageState
+device[778]: SetTextureStageState
+device[779]: SetTextureStageState
+device[780]: SetTextureStageState
+device[781]: SetTexture
+device[782]: SetTextureStageState
+device[783]: SetTextureStageState
+device[784]: SetTextureStageState
+device[785]: SetTextureStageState
+device[786]: SetTextureStageState
+device[787]: SetTextureStageState
+device[788]: SetTextureStageState
+device[789]: SetTextureStageState
+device[790]: SetTextureStageState
+device[791]: SetTextureStageState
+device[792]: SetTextureStageState
+device[793]: SetTextureStageState
+device[794]: SetTextureStageState
+device[795]: SetTextureStageState
+device[796]: SetTextureStageState
+device[797]: SetTextureStageState
+device[798]: SetTextureStageState
+device[799]: SetTextureStageState
+device[800]: SetTexture
+device[801]: SetTextureStageState
+device[802]: SetTextureStageState
+device[803]: SetTextureStageState
+device[804]: SetTextureStageState
+device[805]: SetTextureStageState
+device[806]: SetTextureStageState
+device[807]: SetTextureStageState
+device[808]: SetTextureStageState
+device[809]: SetTextureStageState
+device[810]: SetTextureStageState
+device[811]: SetTextureStageState
+device[812]: SetTextureStageState
+device[813]: SetTextureStageState
+device[814]: SetTextureStageState
+device[815]: SetTextureStageState
+device[816]: SetTextureStageState
+device[817]: SetTextureStageState
+device[818]: SetTextureStageState
+device[819]: SetTexture
+device[820]: SetTextureStageState
+device[821]: SetTextureStageState
+device[822]: SetTextureStageState
+device[823]: SetTextureStageState
+device[824]: SetTextureStageState
+device[825]: SetTextureStageState
+device[826]: SetTextureStageState
+device[827]: SetTextureStageState
+device[828]: SetTextureStageState
+device[829]: SetTextureStageState
+device[830]: SetTextureStageState
+device[831]: SetTextureStageState
+device[832]: SetTextureStageState
+device[833]: SetTextureStageState
+device[834]: SetTextureStageState
+device[835]: SetTextureStageState
+device[836]: SetTextureStageState
+device[837]: SetTextureStageState
+device[838]: SetTexture
+device[839]: SetRenderState
+device[840]: SetRenderState
+device[841]: SetRenderState
+device[842]: SetRenderState
+device[843]: SetTextureStageState
+device[844]: SetTextureStageState
+device[845]: SetTextureStageState
+device[846]: SetTextureStageState
+device[847]: SetTextureStageState
+device[848]: SetTextureStageState
+device[849]: SetTextureStageState
+device[850]: SetTextureStageState
+device[851]: SetTextureStageState
+device[852]: SetTextureStageState
+device[853]: SetTextureStageState
+device[854]: SetTextureStageState
+device[855]: SetTextureStageState
+device[856]: SetTextureStageState
+DebugSetMute
+device[857]: GetDirect3D
+device[858]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[859]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[860]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[861]: CreateTexture -> N2 texture
+CreateTexture 512x128 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+device[862]: GetDirect3D
+device[863]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[864]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[865]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[866]: CreateTexture -> N2 texture
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+device[867]: GetDirect3D
+device[868]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[869]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[870]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[871]: CreateTexture -> N2 texture
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+device[872]: GetDirect3D
+device[873]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[874]: GetDisplayMode
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+device[875]: GetDeviceCaps
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+device[876]: CreateTexture -> N2 texture
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+device[877]: EndScene
+device[878]: Present
+device[879]: TestCooperativeLevel
+device[880]: SetRenderState
+device[881]: SetRenderState
+device[882]: SetRenderState
+device[883]: SetRenderState
+device[884]: SetRenderState
+device[885]: SetRenderState
+device[886]: SetRenderState
+device[887]: SetRenderState
+device[888]: SetRenderState
+device[889]: SetRenderState
+device[890]: SetRenderState
+device[891]: SetRenderState
+device[892]: SetRenderState
+device[893]: SetRenderState
+device[894]: SetRenderState
+device[895]: SetRenderState
+device[896]: SetRenderState
+device[897]: SetRenderState
+device[898]: SetRenderState
+device[899]: SetRenderState
+device[900]: SetRenderState
+device[901]: SetRenderState
+device[902]: SetRenderState
+device[903]: SetRenderState
+device[904]: SetRenderState
+device[905]: SetRenderState
+device[906]: SetRenderState
+device[907]: SetRenderState
+device[908]: SetRenderState
+device[909]: SetRenderState
+device[910]: SetRenderState
+device[911]: SetRenderState
+device[912]: SetRenderState
+device[913]: SetRenderState
+device[914]: SetRenderState
+device[915]: SetRenderState
+device[916]: SetRenderState
+device[917]: SetRenderState
+device[918]: SetRenderState
+device[919]: SetRenderState
+device[920]: SetRenderState
+device[921]: SetRenderState
+device[922]: SetRenderState
+device[923]: SetRenderState
+device[924]: SetRenderState
+device[925]: SetRenderState
+device[926]: SetRenderState
+device[927]: SetRenderState
+device[928]: SetRenderState
+device[929]: SetRenderState
+device[930]: SetPixelShader
+device[931]: SetTextureStageState
+device[932]: SetTextureStageState
+device[933]: SetTextureStageState
+device[934]: SetTextureStageState
+device[935]: SetTextureStageState
+device[936]: SetTextureStageState
+device[937]: SetTextureStageState
+device[938]: SetTextureStageState
+device[939]: SetTextureStageState
+device[940]: SetTextureStageState
+device[941]: SetTextureStageState
+device[942]: SetTextureStageState
+device[943]: SetTextureStageState
+device[944]: SetTextureStageState
+device[945]: SetTextureStageState
+device[946]: SetTextureStageState
+device[947]: SetTextureStageState
+device[948]: SetTextureStageState
+device[949]: SetTexture
+device[950]: SetTextureStageState
+device[951]: SetTextureStageState
+device[952]: SetTextureStageState
+device[953]: SetTextureStageState
+device[954]: SetTextureStageState
+device[955]: SetTextureStageState
+device[956]: SetTextureStageState
+device[957]: SetTextureStageState
+device[958]: SetTextureStageState
+device[959]: SetTextureStageState
+device[960]: SetTextureStageState
+device[961]: SetTextureStageState
+device[962]: SetTextureStageState
+device[963]: SetTextureStageState
+device[964]: SetTextureStageState
+device[965]: SetTextureStageState
+device[966]: SetTextureStageState
+device[967]: SetTextureStageState
+device[968]: SetTexture
+device[969]: SetTextureStageState
+device[970]: SetTextureStageState
+device[971]: SetTextureStageState
+device[972]: SetTextureStageState
+device[973]: SetTextureStageState
+device[974]: SetTextureStageState
+device[975]: SetTextureStageState
+device[976]: SetTextureStageState
+device[977]: SetTextureStageState
+device[978]: SetTextureStageState
+device[979]: SetTextureStageState
+device[980]: SetTextureStageState
+device[981]: SetTextureStageState
+device[982]: SetTextureStageState
+device[983]: SetTextureStageState
+device[984]: SetTextureStageState
+device[985]: SetTextureStageState
+device[986]: SetTextureStageState
+device[987]: SetTexture
+device[988]: SetTextureStageState
+device[989]: SetTextureStageState
+device[990]: SetTextureStageState
+device[991]: SetTextureStageState
+device[992]: SetTextureStageState
+device[993]: SetTextureStageState
+device[994]: SetTextureStageState
+device[995]: SetTextureStageState
+device[996]: SetTextureStageState
+device[997]: SetTextureStageState
+device[998]: SetTextureStageState
+device[999]: SetTextureStageState
+device[1000]: SetTextureStageState
+device[1001]: SetTextureStageState
+device[1002]: SetTextureStageState
+device[1003]: SetTextureStageState
+device[1004]: SetTextureStageState
+device[1005]: SetTextureStageState
+device[1006]: SetTexture
+device[1007]: SetRenderState
+device[1008]: GetDepthStencilSurface
+device[1009]: Clear
+device[1010]: BeginScene
+device[1011]: SetRenderState
+device[1012]: SetRenderState
+device[1013]: SetRenderState
+device[1014]: SetRenderState
+device[1015]: SetRenderState
+device[1016]: SetRenderState
+device[1017]: SetRenderState
+device[1018]: SetRenderState
+device[1019]: SetRenderState
+device[1020]: SetRenderState
+device[1021]: SetRenderState
+device[1022]: SetRenderState
+device[1023]: SetRenderState
+device[1024]: SetRenderState
+device[1025]: SetRenderState
+device[1026]: SetRenderState
+device[1027]: SetRenderState
+device[1028]: SetRenderState
+device[1029]: SetRenderState
+device[1030]: SetRenderState
+device[1031]: SetRenderState
+device[1032]: SetRenderState
+device[1033]: SetRenderState
+device[1034]: SetRenderState
+device[1035]: SetRenderState
+device[1036]: SetRenderState
+device[1037]: SetRenderState
+device[1038]: SetRenderState
+device[1039]: SetRenderState
+device[1040]: SetRenderState
+device[1041]: SetRenderState
+device[1042]: SetRenderState
+device[1043]: SetRenderState
+device[1044]: SetRenderState
+device[1045]: SetRenderState
+device[1046]: SetRenderState
+device[1047]: SetRenderState
+device[1048]: SetRenderState
+device[1049]: SetRenderState
+device[1050]: SetRenderState
+device[1051]: SetRenderState
+device[1052]: SetRenderState
+device[1053]: SetRenderState
+device[1054]: SetRenderState
+device[1055]: SetRenderState
+device[1056]: SetRenderState
+device[1057]: SetRenderState
+device[1058]: SetRenderState
+device[1059]: SetRenderState
+device[1060]: SetRenderState
+device[1061]: SetPixelShader
+device[1062]: SetTextureStageState
+device[1063]: SetTextureStageState
+device[1064]: SetTextureStageState
+device[1065]: SetTextureStageState
+device[1066]: SetTextureStageState
+device[1067]: SetTextureStageState
+device[1068]: SetTextureStageState
+device[1069]: SetTextureStageState
+device[1070]: SetTextureStageState
+device[1071]: SetTextureStageState
+device[1072]: SetTextureStageState
+device[1073]: SetTextureStageState
+device[1074]: SetTextureStageState
+device[1075]: SetTextureStageState
+device[1076]: SetTextureStageState
+device[1077]: SetTextureStageState
+device[1078]: SetTextureStageState
+device[1079]: SetTextureStageState
+device[1080]: SetTexture
+device[1081]: SetTextureStageState
+device[1082]: SetTextureStageState
+device[1083]: SetTextureStageState
+device[1084]: SetTextureStageState
+device[1085]: SetTextureStageState
+device[1086]: SetTextureStageState
+device[1087]: SetTextureStageState
+device[1088]: SetTextureStageState
+device[1089]: SetTextureStageState
+device[1090]: SetTextureStageState
+device[1091]: SetTextureStageState
+device[1092]: SetTextureStageState
+device[1093]: SetTextureStageState
+device[1094]: SetTextureStageState
+device[1095]: SetTextureStageState
+device[1096]: SetTextureStageState
+device[1097]: SetTextureStageState
+device[1098]: SetTextureStageState
+device[1099]: SetTexture
+device[1100]: SetTextureStageState
+device[1101]: SetTextureStageState
+device[1102]: SetTextureStageState
+device[1103]: SetTextureStageState
+device[1104]: SetTextureStageState
+device[1105]: SetTextureStageState
+device[1106]: SetTextureStageState
+device[1107]: SetTextureStageState
+device[1108]: SetTextureStageState
+device[1109]: SetTextureStageState
+device[1110]: SetTextureStageState
+device[1111]: SetTextureStageState
+device[1112]: SetTextureStageState
+device[1113]: SetTextureStageState
+device[1114]: SetTextureStageState
+device[1115]: SetTextureStageState
+device[1116]: SetTextureStageState
+device[1117]: SetTextureStageState
+device[1118]: SetTexture
+device[1119]: SetTextureStageState
+device[1120]: SetTextureStageState
+device[1121]: SetTextureStageState
+device[1122]: SetTextureStageState
+device[1123]: SetTextureStageState
+device[1124]: SetTextureStageState
+device[1125]: SetTextureStageState
+device[1126]: SetTextureStageState
+device[1127]: SetTextureStageState
+device[1128]: SetTextureStageState
+device[1129]: SetTextureStageState
+device[1130]: SetTextureStageState
+device[1131]: SetTextureStageState
+device[1132]: SetTextureStageState
+device[1133]: SetTextureStageState
+device[1134]: SetTextureStageState
+device[1135]: SetTextureStageState
+device[1136]: SetTextureStageState
+device[1137]: SetTexture
+device[1138]: SetRenderState
+device[1139]: SetRenderState
+device[1140]: SetRenderState
+device[1141]: SetRenderState
+device[1142]: SetTextureStageState
+device[1143]: SetTextureStageState
+device[1144]: SetTextureStageState
+device[1145]: SetTextureStageState
+device[1146]: SetTextureStageState
+device[1147]: SetTextureStageState
+device[1148]: SetTextureStageState
+device[1149]: SetTextureStageState
+device[1150]: SetTextureStageState
+device[1151]: SetTextureStageState
+device[1152]: SetTextureStageState
+device[1153]: SetTextureStageState
+device[1154]: SetTextureStageState
+device[1155]: SetTextureStageState
+device[1156]: EndScene
+device[1157]: Present
+device[1158]: TestCooperativeLevel
+device[1159]: SetRenderState
+device[1160]: SetRenderState
+device[1161]: SetRenderState
+device[1162]: SetRenderState
+device[1163]: SetRenderState
+device[1164]: SetRenderState
+device[1165]: SetRenderState
+device[1166]: SetRenderState
+device[1167]: SetRenderState
+device[1168]: SetRenderState
+device[1169]: SetRenderState
+device[1170]: SetRenderState
+device[1171]: SetRenderState
+device[1172]: SetRenderState
+device[1173]: SetRenderState
+device[1174]: SetRenderState
+device[1175]: SetRenderState
+device[1176]: SetRenderState
+device[1177]: SetRenderState
+device[1178]: SetRenderState
+device[1179]: SetRenderState
+device[1180]: SetRenderState
+device[1181]: SetRenderState
+device[1182]: SetRenderState
+device[1183]: SetRenderState
+device[1184]: SetRenderState
+device[1185]: SetRenderState
+device[1186]: SetRenderState
+device[1187]: SetRenderState
+device[1188]: SetRenderState
+device[1189]: SetRenderState
+device[1190]: SetRenderState
+device[1191]: SetRenderState
+device[1192]: SetRenderState
+device[1193]: SetRenderState
+device[1194]: SetRenderState
+device[1195]: SetRenderState
+device[1196]: SetRenderState
+device[1197]: SetRenderState
+device[1198]: SetRenderState
+device[1199]: SetRenderState
+device[1200]: SetRenderState
+N3 census RS: state=22 value=1
+N3 census RS: state=14 value=0
+N3 census RS: state=24 value=0
+N3 census RS: state=23 value=8
+N3 census RS: state=19 value=1
+N3 census RS: state=20 value=4
+N3 census VS: handle=0x1C4
+N3 census FVF: fvf=0x1C4 stride=32 prim=5
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CreateDevice: 640x480 fmt=22 count=1 windowed=0 depth=1
+selected adapter: Intel(R) Arc(TM) B580 Graphics, family 0
+memory budget: deviceLocal=12118 MiB hostVisible=32546 MiB heaps=2
+N3 renderer: 640x480 depth=124 push=64 bytes
+device: Intel(R) Arc(TM) B580 Graphics (8086:e20b), api 1.4.359, queue family 0
+swapchain: 640x480 format=44 presentMode=0 images=2
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 26) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 25) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x16 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x128 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 256x128 levels=1 usage=0 fmt=21 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=21 pool=2 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+CreateTexture 256x256 levels=1 usage=1 fmt=21 pool=0 images=+1
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 2, 3, 75) -> <REDACTED_HASH_PREFIX>
+texture format 75 not host-visible; CPU fallback
+CreateTexture 512x512 levels=1 usage=2 fmt=75 pool=0 images=+0
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 5, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 22) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateCubeTexture edge=256 levels=1 fmt=22 pool=1 images=+6
+CreateTexture 2048x1 levels=1 usage=0 fmt=21 pool=1 images=+1
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 2, 1, 75) -> <REDACTED_HASH_PREFIX>
+CheckDepthStencilMatch(0, 1, 22, 22, 75) -> <REDACTED_HASH_PREFIX>
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 1, 3, 21) -> <REDACTED_HASH_PREFIX>
+resize: 640x480 -> ok
+CreateTexture 512x512 levels=1 usage=0 fmt=21 pool=2 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=22 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+CreateTexture 512x512 levels=1 usage=1 fmt=21 pool=0 images=+1
+CreateTexture 256x256 levels=1 usage=1 fmt=21 pool=0 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 5, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 21) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 5, 22) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateCubeTexture edge=256 levels=1 fmt=22 pool=1 images=+6
+CreateTexture 2048x1 levels=1 usage=0 fmt=21 pool=1 images=+1
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidateVertexShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+ValidatePixelShader -> S_OK
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+GetAdapterDisplayMode(0)
+CheckDeviceFormat(0, 1, 22, 1, 3, 21) -> <REDACTED_HASH_PREFIX>
+first Present
+resize: 656x519 -> ok
+GetAdapterDisplayMode(0)
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+N3 census FVF: fvf=0x1C4 stride=32 prim=4
+GetAdapterDisplayMode(0)
+presents=120 avg_fps=58.0 frameMs p50=15.99 p95=35.78 p99=66.79 max=82.46 n=119
+N3 renderer: draws=56 indexed=0 vertices=336 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=240 avg_fps=62.5 frameMs p50=16.05 p95=25.96 p99=45.08 max=82.46 n=239
+N3 renderer: draws=176 indexed=0 vertices=1056 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=360 avg_fps=62.5 frameMs p50=16.05 p95=19.93 p99=42.08 max=82.46 n=359
+N3 renderer: draws=296 indexed=0 vertices=1776 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=480 avg_fps=62.5 frameMs p50=16.05 p95=18.13 p99=37.16 max=82.46 n=479
+N3 renderer: draws=416 indexed=0 vertices=2496 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=600 avg_fps=62.5 frameMs p50=16.04 p95=17.84 p99=35.77 max=82.46 n=599
+N3 renderer: draws=536 indexed=0 vertices=3216 skipped=0
+N2 stats (present): textures=47 cube=4 buffers=0 images=70 uploadBytes=277001224 uploadCalls=1148 mappedBytes=<REDACTED_HASH_PREFIX> unsupportedFormats=3 failedAllocations=0
+N2 draws (present): drawCalls=860 up=860 indexed=0 indexedUp=0 primitive=0 upBytes=144384 maxUpBytes=192 setTexture=3156482 streamSource=0 setIndices=0
+N2 memory: allocated=35 MiB (host-visible images/buffers)
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=720 avg_fps=62.5 frameMs p50=16.03 p95=17.67 p99=31.46 max=82.46 n=719
+N3 renderer: draws=656 indexed=0 vertices=3936 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=840 avg_fps=62.5 frameMs p50=16.03 p95=17.42 p99=29.55 max=82.46 n=839
+N3 renderer: draws=776 indexed=0 vertices=4656 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 2048x2048 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 1024x512 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 1024x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 1024x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 64x32 levels=1 usage=0 fmt=21 pool=1 images=+1
+presents=960 avg_fps=33.2 frameMs p50=16.03 p95=17.42 p99=32.56 max=187.78 n=958
+N3 renderer: draws=886 indexed=0 vertices=5308 skipped=0
+GetAdapterDisplayMode(0)
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+N3 census RS: state=9 value=1
+GetAdapterDisplayMode(0)
+presents=1080 avg_fps=60.3 frameMs p50=16.04 p95=17.84 p99=35.21 max=187.78 n=1078
+N3 renderer: draws=1370 indexed=0 vertices=7572 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1200 avg_fps=62.5 frameMs p50=16.03 p95=17.67 p99=34.48 max=187.78 n=1198
+N3 renderer: draws=1610 indexed=0 vertices=9012 skipped=0
+N2 stats (present): textures=55 cube=4 buffers=0 images=78 uploadBytes=549816456 uploadCalls=2482 mappedBytes=<REDACTED_HASH_PREFIX> unsupportedFormats=3 failedAllocations=0
+N2 draws (present): drawCalls=1934 up=1934 indexed=0 indexedUp=0 primitive=0 upBytes=329856 maxUpBytes=192 setTexture=6390312 streamSource=0 setIndices=0
+N2 memory: allocated=57 MiB (host-visible images/buffers)
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1320 avg_fps=62.5 frameMs p50=16.03 p95=17.48 p99=33.51 max=187.78 n=1318
+N3 renderer: draws=1850 indexed=0 vertices=10452 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1440 avg_fps=62.5 frameMs p50=16.03 p95=17.37 p99=32.76 max=187.78 n=1438
+N3 renderer: draws=2090 indexed=0 vertices=11892 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1560 avg_fps=62.5 frameMs p50=16.04 p95=17.32 p99=31.71 max=187.78 n=1558
+N3 renderer: draws=2330 indexed=0 vertices=13332 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1680 avg_fps=62.5 frameMs p50=16.04 p95=17.32 p99=30.23 max=187.78 n=1678
+N3 renderer: draws=2570 indexed=0 vertices=14772 skipped=0
+GetAdapterDisplayMode(0)
+presents=1800 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=29.14 max=187.78 n=1798
+N3 renderer: draws=2810 indexed=0 vertices=16212 skipped=0
+N2 stats (present): textures=55 cube=4 buffers=0 images=78 uploadBytes=850988168 uploadCalls=3969 mappedBytes=<REDACTED_HASH_PREFIX> unsupportedFormats=3 failedAllocations=0
+N2 draws (present): drawCalls=3134 up=3134 indexed=0 indexedUp=0 primitive=0 upBytes=560256 maxUpBytes=192 setTexture=9791980 streamSource=0 setIndices=0
+N2 memory: allocated=57 MiB (host-visible images/buffers)
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=1920 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=27.15 max=187.78 n=1918
+N3 renderer: draws=3050 indexed=0 vertices=17652 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2040 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=26.70 max=187.78 n=2038
+N3 renderer: draws=3290 indexed=0 vertices=19092 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2160 avg_fps=62.5 frameMs p50=16.04 p95=17.31 p99=26.05 max=187.78 n=2158
+N3 renderer: draws=3530 indexed=0 vertices=20532 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2280 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=25.78 max=187.78 n=2278
+N3 renderer: draws=3770 indexed=0 vertices=21972 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2400 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=25.37 max=187.78 n=2398
+N3 renderer: draws=4010 indexed=0 vertices=23412 skipped=0
+N2 stats (present): textures=55 cube=4 buffers=0 images=78 uploadBytes=1153208456 uploadCalls=5457 mappedBytes=<REDACTED_HASH_PREFIX> unsupportedFormats=3 failedAllocations=0
+N2 draws (present): drawCalls=4334 up=4334 indexed=0 indexedUp=0 primitive=0 upBytes=790656 maxUpBytes=192 setTexture=<REDACTED_HASH_PREFIX> streamSource=0 setIndices=0
+N2 memory: allocated=57 MiB (host-visible images/buffers)
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2520 avg_fps=62.5 frameMs p50=16.03 p95=17.30 p99=25.19 max=187.78 n=2518
+N3 renderer: draws=4250 indexed=0 vertices=24852 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2640 avg_fps=62.5 frameMs p50=16.03 p95=17.28 p99=24.30 max=187.78 n=2638
+N3 renderer: draws=4490 indexed=0 vertices=26292 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2760 avg_fps=62.5 frameMs p50=16.03 p95=17.27 p99=22.99 max=187.78 n=2758
+N3 renderer: draws=4730 indexed=0 vertices=27732 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=2880 avg_fps=62.5 frameMs p50=16.03 p95=17.28 p99=22.93 max=187.78 n=2878
+N3 renderer: draws=4986 indexed=0 vertices=29236 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=3000 avg_fps=34.0 frameMs p50=16.03 p95=17.34 p99=26.32 max=214.03 n=2997
+N3 renderer: draws=5448 indexed=0 vertices=31392 skipped=0
+N2 stats (present): textures=55 cube=4 buffers=0 images=78 uploadBytes=1433433608 uploadCalls=7162 mappedBytes=<REDACTED_HASH_PREFIX> unsupportedFormats=3 failedAllocations=0
+N2 draws (present): drawCalls=5772 up=5772 indexed=0 indexedUp=0 primitive=0 upBytes=1046016 maxUpBytes=192 setTexture=<REDACTED_HASH_PREFIX> streamSource=0 setIndices=0
+N2 memory: allocated=57 MiB (host-visible images/buffers)
+GetAdapterDisplayMode(0)
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+CreateTexture 512x512 levels=1 usage=0 fmt=22 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CheckDeviceFormat(0, 1, 22, 0, 3, 20) -> <REDACTED_HASH_PREFIX>
+CheckDeviceFormat(0, 1, 22, 0, 3, 21) -> <REDACTED_HASH_PREFIX>
+DebugSetMute
+GetDeviceCaps(0, 1, p=<REDACTED_HASH_PREFIX> sizeof=212)
+CreateTexture 512x64 levels=1 usage=0 fmt=21 pool=1 images=+1
+GetAdapterDisplayMode(0)
+presents=3120 avg_fps=60.7 frameMs p50=16.03 p95=17.31 p99=26.30 max=214.03 n=3117
+N3 renderer: draws=5567 indexed=0 vertices=32106 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=3240 avg_fps=62.5 frameMs p50=16.03 p95=17.31 p99=26.12 max=214.03 n=3237
+N3 renderer: draws=5687 indexed=0 vertices=32826 skipped=0
+GetAdapterDisplayMode(0)
+GetAdapterDisplayMode(0)
+presents=3360 avg_fps=62.5 frameMs p50=16.03 p95=17.30 p99=25.80 max=214.03 n=3357
+N3 renderer: draws=5807 indexed=0 vertices=33546 skipped=0
+GetAdapterDisplayMode(0)

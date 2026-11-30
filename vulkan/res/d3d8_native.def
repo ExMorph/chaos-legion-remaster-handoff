@@ -1,0 +1,7 @@
+LIBRARY d3d8_native
+
+EXPORTS
+    Direct3DCreate8
+    ValidatePixelShader
+    ValidateVertexShader
+    DebugSetMute

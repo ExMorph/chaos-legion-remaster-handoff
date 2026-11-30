@@ -1,0 +1,28 @@
+# Never commit game binaries or assets.
+*.exe
+*.dll
+*.bin
+*.pac
+*.cpc
+*.tim
+*.tga
+*.png
+*.jpg
+*.mpg
+*.avi
+*.zip
+*.7z
+*.rar
+*.dat
+*.save
+
+# Toolchain / generated artifacts.
+build/
+__pycache__/
+*.pyc
+*.spv
+
+# Local state.
+*.bak
+*.log
+!logs/native-vk-clean.log

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chaos-legion-remast.local/schemas/ability_map.schema.json",
+  "title": "Ability / combat action map",
+  "type": "object",
+  "required": ["schema_version", "character_id", "abilities"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "character_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "abilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "input", "clip_id", "damage", "hitbox"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "input": { "type": "string", "description": "e.g. square, triangle, L1+circle" },
+          "clip_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "damage": { "type": "integer", "minimum": 0 },
+          "hitbox": {
+            "type": "object",
+            "required": ["shape", "half_extents", "offset"],
+            "additionalProperties": false,
+            "properties": {
+              "shape": { "enum": ["box", "sphere", "capsule"] },
+              "half_extents": {
+                "type": "array",
+                "items": { "type": "number" },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "offset": {
+                "type": "array",
+                "items": { "type": "number" },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            }
+          },
+          "vfx_id": { "type": "string" },
+          "alg_range_id": { "type": "string" },
+          "cooldown_ms": { "type": "integer", "minimum": 0, "default": 0 },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

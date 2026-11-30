@@ -1,0 +1,106 @@
+#pragma once
+
+#define VK_NO_PROTOTYPES
+#define VK_USE_PLATFORM_WIN32_KHR
+#include <vulkan/vulkan.h>
+
+namespace nvk {
+
+// Loaded once from LoadLibrary("vulkan-1.dll"). No import lib is needed,
+// which keeps the x86 build simple.
+bool VkLoad();
+bool VkLoadInstance(VkInstance instance);
+bool VkLoaded();
+const char* VkLastError();
+
+extern PFN_vkGetInstanceProcAddr fnGetInstanceProcAddr;
+extern PFN_vkCreateInstance fnCreateInstance;
+extern PFN_vkEnumeratePhysicalDevices fnEnumeratePhysicalDevices;
+extern PFN_vkGetPhysicalDeviceProperties fnGetPhysicalDeviceProperties;
+extern PFN_vkGetPhysicalDeviceFormatProperties fnGetPhysicalDeviceFormatProperties;
+extern PFN_vkGetPhysicalDeviceMemoryProperties fnGetPhysicalDeviceMemoryProperties;
+extern PFN_vkGetPhysicalDeviceQueueFamilyProperties fnGetPhysicalDeviceQueueFamilyProperties;
+extern PFN_vkCreateWin32SurfaceKHR fnCreateWin32SurfaceKHR;
+extern PFN_vkGetPhysicalDeviceSurfaceSupportKHR fnGetPhysicalDeviceSurfaceSupportKHR;
+extern PFN_vkGetPhysicalDeviceSurfaceCapabilitiesKHR fnGetPhysicalDeviceSurfaceCapabilitiesKHR;
+extern PFN_vkGetPhysicalDeviceSurfaceFormatsKHR fnGetPhysicalDeviceSurfaceFormatsKHR;
+extern PFN_vkGetPhysicalDeviceSurfacePresentModesKHR fnGetPhysicalDeviceSurfacePresentModesKHR;
+extern PFN_vkCreateDevice fnCreateDevice;
+extern PFN_vkGetDeviceQueue fnGetDeviceQueue;
+extern PFN_vkCreateSwapchainKHR fnCreateSwapchainKHR;
+extern PFN_vkGetSwapchainImagesKHR fnGetSwapchainImagesKHR;
+extern PFN_vkCreateCommandPool fnCreateCommandPool;
+extern PFN_vkAllocateCommandBuffers fnAllocateCommandBuffers;
+extern PFN_vkFreeCommandBuffers fnFreeCommandBuffers;
+extern PFN_vkBeginCommandBuffer fnBeginCommandBuffer;
+extern PFN_vkCmdPipelineBarrier fnCmdPipelineBarrier;
+extern PFN_vkCmdClearColorImage fnCmdClearColorImage;
+extern PFN_vkEndCommandBuffer fnEndCommandBuffer;
+extern PFN_vkCreateSemaphore fnCreateSemaphore;
+extern PFN_vkCreateFence fnCreateFence;
+extern PFN_vkWaitForFences fnWaitForFences;
+extern PFN_vkResetFences fnResetFences;
+extern PFN_vkAcquireNextImageKHR fnAcquireNextImageKHR;
+extern PFN_vkQueueSubmit fnQueueSubmit;
+extern PFN_vkQueuePresentKHR fnQueuePresentKHR;
+extern PFN_vkDeviceWaitIdle fnDeviceWaitIdle;
+
+// N2 resources: host-visible images/buffers, views and samplers.
+extern PFN_vkCreateImage fnCreateImage;
+extern PFN_vkDestroyImage fnDestroyImage;
+extern PFN_vkGetImageMemoryRequirements fnGetImageMemoryRequirements;
+extern PFN_vkGetImageSubresourceLayout fnGetImageSubresourceLayout;
+extern PFN_vkGetBufferMemoryRequirements fnGetBufferMemoryRequirements;
+extern PFN_vkCreateBuffer fnCreateBuffer;
+extern PFN_vkDestroyBuffer fnDestroyBuffer;
+extern PFN_vkAllocateMemory fnAllocateMemory;
+extern PFN_vkFreeMemory fnFreeMemory;
+extern PFN_vkMapMemory fnMapMemory;
+extern PFN_vkUnmapMemory fnUnmapMemory;
+extern PFN_vkFlushMappedMemoryRanges fnFlushMappedMemoryRanges;
+extern PFN_vkBindImageMemory fnBindImageMemory;
+extern PFN_vkBindBufferMemory fnBindBufferMemory;
+extern PFN_vkCreateImageView fnCreateImageView;
+extern PFN_vkDestroyImageView fnDestroyImageView;
+extern PFN_vkCreateSampler fnCreateSampler;
+extern PFN_vkDestroySampler fnDestroySampler;
+
+// N3 fixed-function pipeline: render pass, pipelines, descriptors, draw calls.
+extern PFN_vkCreateRenderPass fnCreateRenderPass;
+extern PFN_vkDestroyRenderPass fnDestroyRenderPass;
+extern PFN_vkCreateFramebuffer fnCreateFramebuffer;
+extern PFN_vkDestroyFramebuffer fnDestroyFramebuffer;
+extern PFN_vkCreateShaderModule fnCreateShaderModule;
+extern PFN_vkDestroyShaderModule fnDestroyShaderModule;
+extern PFN_vkCreatePipelineLayout fnCreatePipelineLayout;
+extern PFN_vkDestroyPipelineLayout fnDestroyPipelineLayout;
+extern PFN_vkCreateDescriptorSetLayout fnCreateDescriptorSetLayout;
+extern PFN_vkDestroyDescriptorSetLayout fnDestroyDescriptorSetLayout;
+extern PFN_vkCreateDescriptorPool fnCreateDescriptorPool;
+extern PFN_vkDestroyDescriptorPool fnDestroyDescriptorPool;
+extern PFN_vkAllocateDescriptorSets fnAllocateDescriptorSets;
+extern PFN_vkUpdateDescriptorSets fnUpdateDescriptorSets;
+extern PFN_vkCreateGraphicsPipelines fnCreateGraphicsPipelines;
+extern PFN_vkDestroyPipeline fnDestroyPipeline;
+extern PFN_vkCmdBeginRenderPass fnCmdBeginRenderPass;
+extern PFN_vkCmdEndRenderPass fnCmdEndRenderPass;
+extern PFN_vkCmdBindPipeline fnCmdBindPipeline;
+extern PFN_vkCmdBindVertexBuffers fnCmdBindVertexBuffers;
+extern PFN_vkCmdBindIndexBuffer fnCmdBindIndexBuffer;
+extern PFN_vkCmdDraw fnCmdDraw;
+extern PFN_vkCmdDrawIndexed fnCmdDrawIndexed;
+extern PFN_vkCmdBindDescriptorSets fnCmdBindDescriptorSets;
+extern PFN_vkCmdPushConstants fnCmdPushConstants;
+extern PFN_vkCmdSetViewport fnCmdSetViewport;
+extern PFN_vkCmdSetScissor fnCmdSetScissor;
+extern PFN_vkCmdClearAttachments fnCmdClearAttachments;
+
+extern PFN_vkDestroyFence fnDestroyFence;
+extern PFN_vkDestroySemaphore fnDestroySemaphore;
+extern PFN_vkDestroyCommandPool fnDestroyCommandPool;
+extern PFN_vkDestroySwapchainKHR fnDestroySwapchainKHR;
+extern PFN_vkDestroySurfaceKHR fnDestroySurfaceKHR;
+extern PFN_vkDestroyDevice fnDestroyDevice;
+extern PFN_vkDestroyInstance fnDestroyInstance;
+
+}  // namespace nvk

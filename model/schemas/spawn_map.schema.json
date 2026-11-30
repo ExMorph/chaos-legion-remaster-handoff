@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chaos-legion-remast.local/schemas/spawn_map.schema.json",
+  "title": "Level spawn map",
+  "type": "object",
+  "required": ["schema_version", "level_id", "game", "spawns"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "level_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "game": { "enum": ["chaos_legion", "dmc3", "custom"] },
+    "spawns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "character_id", "position", "yaw_degrees", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "character_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "position": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "yaw_degrees": { "type": "number" },
+          "role": { "enum": ["player", "companion", "enemy", "npc"] },
+          "scripted_behavior": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}
