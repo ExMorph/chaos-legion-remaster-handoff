@@ -103,6 +103,17 @@ class NvkRenderer final {
     }
   };
 
+  struct SkipKey {
+    uint32_t fvf;
+    uint32_t stride;
+    uint32_t topology;
+    bool operator<(const SkipKey& o) const {
+      if (fvf != o.fvf) return fvf < o.fvf;
+      if (stride != o.stride) return stride < o.stride;
+      return topology < o.topology;
+    }
+  };
+
   struct SamplerKey {
     uint32_t mag;
     uint32_t min;
@@ -146,6 +157,7 @@ class NvkRenderer final {
   std::vector<VkImageView> m_colorViews;
   std::vector<VkFramebuffer> m_framebuffers;
   std::map<PipelineKey, VkPipeline> m_pipelines;
+  std::map<SkipKey, uint64_t> m_skipReasons;
   std::map<SamplerKey, VkSampler> m_samplers;
   std::map<DescriptorKey, VkDescriptorSet> m_descriptors;
   std::unique_ptr<VkGpuImage> m_whiteImage;

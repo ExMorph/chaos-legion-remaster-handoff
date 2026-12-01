@@ -459,7 +459,11 @@ bool NvkRenderer::BeginRenderPass(VkCommandBuffer cb, uint32_t imageIndex,
 
 VkPipeline NvkRenderer::GetPipeline(const NvkDrawDesc& desc) {
   const uint32_t layout = AttributeLayout(desc);
-  if (layout == UINT32_MAX) return VK_NULL_HANDLE;
+  if (layout == UINT32_MAX) {
+    ++m_skipReasons[SkipKey{desc.fvf, desc.stride,
+                            static_cast<uint32_t>(desc.topology)}];
+    return VK_NULL_HANDLE;
+  }
   PipelineKey key{static_cast<uint32_t>(desc.topology), layout,
                   desc.cullMode, desc.depthTest, desc.depthCompare,
                   desc.depthWrite, desc.blendEnable, desc.srcBlend,
@@ -755,6 +759,22 @@ void NvkRenderer::Shutdown() {
       static_cast<unsigned long long>(m_indexedDraws),
       static_cast<unsigned long long>(m_drawnVertices),
       static_cast<unsigned long long>(m_skippedDraws), m_pipelines.size());
+  if (!m_skipReasons.empty()) {
+    std::vector<std::pair<uint64_t, SkipKey>> ranked;
+    ranked.reserve(m_skipReasons.size());
+    for (const auto& item : m_skipReasons) {
+      ranked.emplace_back(item.second, item.first);
+    }
+    std::sort(ranked.begin(), ranked.end(),
+              [](const auto& a, const auto& b) { return a.first > b.first; });
+    const size_t limit = std::min<size_t>(8, ranked.size());
+    for (size_t i = 0; i < limit; ++i) {
+      const SkipKey& k = ranked[i].second;
+      Log("N3 skip[%zu]: count=%llu fvf=%#x stride=%u topology=%u", i,
+          static_cast<unsigned long long>(ranked[i].first), k.fvf, k.stride,
+          k.topology);
+    }
+  }
 }
 
 }  // namespace nvk
